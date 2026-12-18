@@ -1,0 +1,23 @@
+.env
+.demo_credentials.json
+certs/
+*.key
+*.pem
+data/*.db
+data/vault/
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+logs/
+*.log
+
+.demo_credentials.json
+
+data/securewatch.db
+
+# Local debug and test scripts
+_*.py
+
+# Sensitive sample data
+data/samples/payroll.csv

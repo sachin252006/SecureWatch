@@ -1,0 +1,12 @@
+services:
+  securewatch:
+    build: .
+    ports: ["5000:5000"]
+    environment:
+      SW_DEMO: "1"
+      SW_SECRET: ${SW_SECRET:?set SW_SECRET}
+      SW_CREDS: /app/data/demo_credentials.json
+    volumes: ["sw-data:/app/data"]
+    read_only: false
+volumes:
+  sw-data:
